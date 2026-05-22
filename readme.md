@@ -1,2 +1,2 @@
 Iniciamos nosso primeiro site em PHP, desde a criação do nosso próprio banco de dados até o login de pessoas com pemissões diferentes.
-Além disso, foi visto como mostrar informações do nosso banco de dados no site e sair do site 
+Além disso, foi visto como mostrar informações do nosso banco de dados e sair do site 
